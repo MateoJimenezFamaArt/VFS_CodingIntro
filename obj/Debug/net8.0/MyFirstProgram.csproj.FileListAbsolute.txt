@@ -1,0 +1,14 @@
+C:\Users\gd81mateo\Desktop\MyFirstProgram\bin\Debug\net8.0\MyFirstProgram.exe
+C:\Users\gd81mateo\Desktop\MyFirstProgram\bin\Debug\net8.0\MyFirstProgram.deps.json
+C:\Users\gd81mateo\Desktop\MyFirstProgram\bin\Debug\net8.0\MyFirstProgram.runtimeconfig.json
+C:\Users\gd81mateo\Desktop\MyFirstProgram\bin\Debug\net8.0\MyFirstProgram.dll
+C:\Users\gd81mateo\Desktop\MyFirstProgram\bin\Debug\net8.0\MyFirstProgram.pdb
+C:\Users\gd81mateo\Desktop\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gd81mateo\Desktop\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.AssemblyInfoInputs.cache
+C:\Users\gd81mateo\Desktop\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.AssemblyInfo.cs
+C:\Users\gd81mateo\Desktop\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.csproj.CoreCompileInputs.cache
+C:\Users\gd81mateo\Desktop\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.dll
+C:\Users\gd81mateo\Desktop\MyFirstProgram\obj\Debug\net8.0\refint\MyFirstProgram.dll
+C:\Users\gd81mateo\Desktop\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.pdb
+C:\Users\gd81mateo\Desktop\MyFirstProgram\obj\Debug\net8.0\MyFirstProgram.genruntimeconfig.cache
+C:\Users\gd81mateo\Desktop\MyFirstProgram\obj\Debug\net8.0\ref\MyFirstProgram.dll
